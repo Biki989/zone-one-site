@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --obsidian: #09090b;
+  --charcoal: #141416;
+  --arch: #f4f3ef;
+  --concrete: #a1a1aa;
+  --concrete-dark: #52525b;
+  --crimson: #ee1c25;
+  --crimson-bright: #ff4750;
+  --crimson-cta: #dc2626;
+  --crimson-ink: #b91c1c;
+  --line-dark: rgba(244, 243, 239, 0.12);
+  --line-light: rgba(9, 9, 11, 0.14);
+}
+
+html {
+  background: var(--obsidian);
+  color: var(--arch);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
